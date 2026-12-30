@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Open Case: name every part of a computer</title>
+<meta name="description" content="A 3D desktop PC and laptop you can take apart. Learn the parts, then test yourself by typing their names.">
+<meta name="theme-color" content="#eef0f3">
+<meta property="og:title" content="Open Case: name every part of a computer">
+<meta property="og:description" content="A 3D desktop PC and laptop you can take apart. Learn the parts, then test yourself.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/fonts/urbanist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="explore">
+<a class="skip" href="#panel">Skip to the parts list</a>
+
+<main id="stage">
+  <canvas id="view" tabindex="0" aria-label="3D model"></canvas>
+  <p id="tag" aria-hidden="true" hidden></p>
+  <p id="loading" role="status">Loading…</p>
+</main>
+
+<header class="top">
+  <h1 translate="no">Open Case</h1>
+  <nav class="modes device" aria-label="Computer">
+    <a href="./" data-device="desktop">Desktop</a>
+    <a href="?device=laptop" data-device="laptop">Laptop</a>
+  </nav>
+  <nav class="modes" aria-label="Mode">
+    <button type="button" data-go="explore" aria-pressed="true">Explore</button>
+    <button type="button" data-go="practice" aria-pressed="false">Practice</button>
+    <button type="button" data-go="test" aria-pressed="false">Test</button>
+  </nav>
+</header>
+
+<button type="button" id="openList" class="chip" aria-expanded="false" aria-controls="panel">Parts list</button>
+
+<aside id="panel" class="panel" aria-label="Parts list" tabindex="-1">
+  <div class="panel-head">
+    <p class="lead" id="lead">Every piece inside a computer has a name.</p>
+    <label for="find">Find a part</label>
+    <input id="find" name="find" type="search" autocomplete="off" spellcheck="false" placeholder="Try heatsink…">
+    <label for="systemPick">System</label>
+    <select id="systemPick" name="system"></select>
+  </div>
+  <div id="list" class="list"></div>
+</aside>
+
+<section id="card" class="card" aria-label="Selected part" aria-live="polite" hidden>
+  <div class="card-top"><p id="cardSystem" class="label"></p><button type="button" id="cardClose" class="quiet">Close</button></div>
+  <h2 id="cardName"></h2>
+  <p id="cardAlso" class="also"></p>
+  <p id="cardDoes"></p>
+  <h3>When it goes wrong</h3>
+  <p id="cardFails"></p>
+</section>
+
+<section id="setup" class="sheet" aria-labelledby="setupTitle" hidden>
+  <h2 id="setupTitle"></h2>
+  <p id="setupText"></p>
+  <form id="setupForm">
+    <fieldset id="scope"><legend>Which parts?</legend><div class="choices" id="scopeChoices"></div></fieldset>
+    <button type="submit" class="primary" id="startBtn">Start</button>
+  </form>
+  <p id="bestLine" class="label"></p>
+</section>
+
+<section id="quiz" class="quiz" aria-label="Question" hidden>
+  <div class="quiz-row label"><span id="quizCount"></span><span id="quizClock"></span></div>
+  <progress id="quizBar" max="1" value="0" aria-label="Progress"></progress>
+  <form id="answerForm" autocomplete="off">
+    <label for="answer" id="ask">What is this part?</label>
+    <input id="answer" name="answer" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="Type its name…">
+    <div class="quiz-actions">
+      <button type="submit" class="primary" id="checkBtn">Check</button>
+      <button type="button" id="skipBtn">Skip</button>
+      <button type="button" id="quitBtn" class="quiet">End round</button>
+    </div>
+  </form>
+  <p id="feedback" role="status" aria-live="polite"></p>
+</section>
+
+<section id="result" class="sheet result" aria-labelledby="resultTitle" tabindex="-1" hidden>
+  <p id="resultScope" class="label"></p>
+  <h2 id="resultTitle"></h2>
+  <dl id="resultStats"></dl>
+  <p id="resultNote"></p>
+  <div class="quiz-actions">
+    <button type="button" class="primary" id="againMisses">Practice the misses</button>
+    <button type="button" id="again">Go again</button>
+  </div>
+  <p class="label legend"><span class="dot ok"></span>right <span class="dot no"></span>missed. Tap a part to see its name.</p>
+</section>
+
+<div class="tools" role="group" aria-label="View">
+  <div class="seg" role="group" aria-label="Case">
+    <button type="button" data-body="solid" aria-pressed="false">Case</button>
+    <button type="button" data-body="xray" aria-pressed="true">X-ray</button>
+    <button type="button" data-body="off" aria-pressed="false">No case</button>
+  </div>
+  <label class="slide" for="apart"><span>Take apart</span><input id="apart" name="apart" type="range" min="0" max="100" value="0"></label>
+  <button type="button" id="resetView">Reset view</button>
+</div>
+
+<footer class="credit" id="credit">Every part was modeled for this page and simplified.</footer>
+<noscript><p class="noscript">Open Case draws a 3D model, so it needs JavaScript turned on.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

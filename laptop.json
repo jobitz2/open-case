@@ -1,0 +1,780 @@
+{
+ "systems": [
+  {
+   "id": "screen",
+   "name": "Screen"
+  },
+  {
+   "id": "keys",
+   "name": "Keyboard and trackpad"
+  },
+  {
+   "id": "board",
+   "name": "Motherboard"
+  },
+  {
+   "id": "cooling",
+   "name": "Cooling"
+  },
+  {
+   "id": "storage",
+   "name": "Memory, storage and Wi-Fi"
+  },
+  {
+   "id": "power",
+   "name": "Battery and sound"
+  },
+  {
+   "id": "ports",
+   "name": "Ports"
+  },
+  {
+   "id": "case",
+   "name": "Case"
+  }
+ ],
+ "parts": [
+  {
+   "id": "screen",
+   "name": "Screen",
+   "also": [
+    "display",
+    "LCD",
+    "LCD panel",
+    "LCD screen",
+    "display panel",
+    "screen panel",
+    "monitor"
+   ],
+   "system": "screen",
+   "core": true,
+   "does": "Makes the picture. Tiny colored dots block or pass the light from behind.",
+   "fails": "Cracks, lines or dead spots mean a new panel. The rest of the laptop is often fine."
+  },
+  {
+   "id": "backlight",
+   "name": "Screen backlight",
+   "also": [
+    "LED backlight",
+    "display backlight",
+    "screen light"
+   ],
+   "system": "screen",
+   "core": false,
+   "does": "A thin sheet, lit from one edge by LEDs, that shines through the picture.",
+   "fails": "If the screen looks black but you can see a faint picture with a flashlight, this has failed.",
+   "shares": [
+    "backlight"
+   ]
+  },
+  {
+   "id": "bezel",
+   "name": "Bezel",
+   "also": [
+    "screen frame",
+    "display bezel",
+    "screen bezel",
+    "screen border",
+    "display frame"
+   ],
+   "system": "screen",
+   "core": true,
+   "does": "The frame around the picture. It covers the edges and the camera wires.",
+   "fails": "It’s held by clips or glue. If it lifts, press it back before it catches on something."
+  },
+  {
+   "id": "webcam",
+   "name": "Webcam",
+   "also": [
+    "camera",
+    "web cam",
+    "front camera",
+    "built in camera"
+   ],
+   "system": "screen",
+   "core": true,
+   "does": "The small camera above the screen. The light beside it shows when it is on.",
+   "fails": "Not working? Check for a privacy shutter or a camera key before anything else."
+  },
+  {
+   "id": "microphones",
+   "name": "Microphones",
+   "also": [
+    "mics",
+    "mic",
+    "microphone array",
+    "built in microphones"
+   ],
+   "system": "screen",
+   "core": true,
+   "does": "Two tiny microphones. Using both helps the laptop pick out your voice.",
+   "fails": "If people can’t hear you, check the mute key and which microphone the app is using."
+  },
+  {
+   "id": "hinges",
+   "name": "Hinges",
+   "also": [
+    "screen hinges",
+    "lid hinges",
+    "display hinges",
+    "metal hinges"
+   ],
+   "system": "screen",
+   "core": true,
+   "does": "Hold the screen up and let it fold flat.",
+   "fails": "A stiff hinge can crack the case around it. Open the lid from the middle, not a corner."
+  },
+  {
+   "id": "lid",
+   "name": "Lid",
+   "also": [
+    "display lid",
+    "screen lid",
+    "top cover",
+    "display cover",
+    "back of the screen",
+    "LCD back cover"
+   ],
+   "system": "screen",
+   "core": true,
+   "does": "The outer shell behind the screen.",
+   "fails": "Pressure on a closed lid can crack the screen inside. Don’t stack heavy books on it."
+  },
+  {
+   "id": "display_cable",
+   "name": "Display cable",
+   "also": [
+    "screen cable",
+    "LCD cable",
+    "video cable",
+    "display ribbon cable",
+    "eDP cable"
+   ],
+   "system": "screen",
+   "core": false,
+   "does": "Carries the picture from the motherboard to the screen, passing by the hinge.",
+   "fails": "If the picture flickers when you move the lid, this cable is a likely cause."
+  },
+  {
+   "id": "wifi_antennas",
+   "name": "Wi-Fi antennas",
+   "also": [
+    "antennas",
+    "Wi-Fi aerials",
+    "aerials",
+    "wireless antennas"
+   ],
+   "system": "screen",
+   "core": false,
+   "does": "Thin foil strips inside the lid. Up there they get the clearest signal.",
+   "fails": "Damage them during a screen repair and the Wi-Fi turns weak."
+  },
+  {
+   "id": "keyboard",
+   "name": "Keyboard",
+   "also": [
+    "keys",
+    "laptop keyboard",
+    "keypad"
+   ],
+   "system": "keys",
+   "core": true,
+   "does": "Every key sits on a thin switch layer that senses the press.",
+   "fails": "Spilled drinks are the usual killer. Turn it off right away and let it dry."
+  },
+  {
+   "id": "keyboard_backlight",
+   "name": "Keyboard backlight",
+   "also": [
+    "key backlight",
+    "keyboard light",
+    "backlit keyboard",
+    "key light"
+   ],
+   "system": "keys",
+   "core": false,
+   "does": "A thin glowing sheet under the keys, so you can type in the dark.",
+   "fails": "If it’s off, look for a key with a light symbol before assuming it broke.",
+   "shares": [
+    "backlight"
+   ]
+  },
+  {
+   "id": "trackpad",
+   "name": "Trackpad",
+   "also": [
+    "touchpad",
+    "touch pad",
+    "track pad",
+    "mouse pad",
+    "mousepad"
+   ],
+   "system": "keys",
+   "core": true,
+   "does": "Senses where your fingers are and moves the pointer.",
+   "fails": "If it bulges or stops clicking, the battery underneath may be swelling. Get it checked soon."
+  },
+  {
+   "id": "power_button",
+   "name": "Power button",
+   "also": [
+    "power key",
+    "on button",
+    "start button",
+    "power on button"
+   ],
+   "system": "keys",
+   "core": true,
+   "does": "Turns the laptop on. Hold it for several seconds to force it off.",
+   "fails": "If nothing happens, plug in the charger, wait a few minutes and try again."
+  },
+  {
+   "id": "keyboard_cable",
+   "name": "Keyboard ribbon cable",
+   "also": [
+    "keyboard cable",
+    "keyboard flex cable",
+    "keyboard ribbon",
+    "keyboard connector"
+   ],
+   "system": "keys",
+   "core": false,
+   "does": "A flat, flexible cable from the keys to the motherboard.",
+   "fails": "It tears easily. Lift the keyboard slowly, because this is still attached."
+  },
+  {
+   "id": "trackpad_cable",
+   "name": "Trackpad ribbon cable",
+   "also": [
+    "trackpad cable",
+    "touchpad cable",
+    "touchpad ribbon cable",
+    "trackpad flex cable",
+    "trackpad ribbon"
+   ],
+   "system": "keys",
+   "core": false,
+   "does": "A flat, flexible cable from the trackpad to the motherboard.",
+   "fails": "If the trackpad is dead after a repair, this may not be seated."
+  },
+  {
+   "id": "motherboard",
+   "name": "Motherboard",
+   "also": [
+    "mainboard",
+    "logic board",
+    "main board",
+    "mobo",
+    "system board"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "The main circuit board. In a laptop the processor is usually soldered to it for good.",
+   "fails": "Often the most expensive repair, because so much is soldered to this one board."
+  },
+  {
+   "id": "cpu",
+   "name": "CPU",
+   "also": [
+    "processor",
+    "central processing unit",
+    "CPU chip"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "The main processor. It runs the instructions in every program.",
+   "fails": "It rarely fails. If the laptop slows down when it’s hot, clean the fans first."
+  },
+  {
+   "id": "gpu_chip",
+   "name": "Graphics chip",
+   "also": [
+    "GPU",
+    "GPU chip",
+    "graphics processor",
+    "graphics processing unit",
+    "graphics card",
+    "dedicated GPU",
+    "video card"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Draws games, video and 3D. Many thin laptops skip it and use graphics built into the CPU.",
+   "fails": "If games stutter on battery, that’s normal: it runs slower to save power."
+  },
+  {
+   "id": "vram",
+   "name": "Video memory",
+   "also": [
+    "VRAM",
+    "VRAM chips",
+    "graphics memory",
+    "GPU memory",
+    "video RAM",
+    "GDDR",
+    "memory chips"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Memory just for the graphics chip. It holds the images being drawn.",
+   "fails": "It’s soldered down, so you can’t add more later."
+  },
+  {
+   "id": "chokes",
+   "name": "Chokes",
+   "also": [
+    "inductors",
+    "coils",
+    "power chokes"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Small coils that smooth the power going to the processor and graphics chip.",
+   "fails": "They can make a faint whine under load. It’s annoying but usually harmless."
+  },
+  {
+   "id": "bios_chip",
+   "name": "BIOS chip",
+   "also": [
+    "BIOS",
+    "UEFI chip",
+    "BIOS flash chip",
+    "firmware chip"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Stores the first program that runs when you press the power button.",
+   "fails": "Keep the charger plugged in during a BIOS update. Losing power halfway can stop it starting."
+  },
+  {
+   "id": "cmos_battery",
+   "name": "CMOS battery",
+   "also": [
+    "coin cell",
+    "clock battery",
+    "BIOS battery",
+    "coin battery",
+    "coin cell battery",
+    "CR2032"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "A small cell that keeps the clock running when the main battery is flat. Some laptops don’t have one.",
+   "fails": "When it runs flat, the date and time can reset."
+  },
+  {
+   "id": "cooling_fans",
+   "name": "Cooling fans",
+   "also": [
+    "fans",
+    "laptop fans",
+    "blower fans",
+    "CPU fans",
+    "blowers"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "Pull air in from below and blow it out through the fins.",
+   "fails": "Dust makes them loud and weak. Blow it out with short bursts of air."
+  },
+  {
+   "id": "heat_pipes",
+   "name": "Heat pipes",
+   "also": [
+    "heatpipes",
+    "copper pipes",
+    "cooling pipes"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "Sealed copper pipes with a little liquid inside. They carry heat from the chips to the fins.",
+   "fails": "A bent or cracked pipe stops moving heat, and the laptop runs hot."
+  },
+  {
+   "id": "heatsink_fins",
+   "name": "Heatsink fins",
+   "also": [
+    "heatsink",
+    "fins",
+    "cooling fins",
+    "radiator",
+    "heat sink fins",
+    "radiator fins"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "Thin metal sheets at the edge. The fans push air through them to carry the heat away.",
+   "fails": "A mat of dust builds up between the fan and the fins, where you can’t see it."
+  },
+  {
+   "id": "cold_plates",
+   "name": "Cold plates",
+   "also": [
+    "copper plates",
+    "cold plate",
+    "heat spreaders",
+    "heatsink plates",
+    "contact plates"
+   ],
+   "system": "cooling",
+   "core": false,
+   "does": "Flat copper plates that press on the chips and pass their heat to the pipes.",
+   "fails": "Uneven screws leave a gap, and that chip overheats."
+  },
+  {
+   "id": "thermal_paste",
+   "name": "Thermal paste",
+   "also": [
+    "thermal compound",
+    "thermal grease",
+    "heatsink paste",
+    "thermal interface material"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "Fills the tiny gaps between the chips and the copper plates, so heat can cross.",
+   "fails": "It dries out over the years. Fresh paste can bring temperatures back down."
+  },
+  {
+   "id": "ram",
+   "name": "RAM sticks",
+   "also": [
+    "RAM",
+    "memory",
+    "memory sticks",
+    "SO-DIMM",
+    "sodimms",
+    "memory modules",
+    "laptop RAM",
+    "random access memory",
+    "RAM modules"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Fast short-term memory for whatever is open right now. These are shorter than desktop sticks.",
+   "fails": "In many thin laptops the memory is soldered on, so check before you buy an upgrade."
+  },
+  {
+   "id": "ram_slots",
+   "name": "RAM slots",
+   "also": [
+    "memory slots",
+    "SO-DIMM slots",
+    "DIMM slots",
+    "RAM sockets"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Hold the memory sticks at a low angle, then flat, with a clip on each side.",
+   "fails": "If a stick isn’t clicked in on both sides, the laptop may not start."
+  },
+  {
+   "id": "nvme_ssd",
+   "name": "NVMe SSD",
+   "also": [
+    "SSD",
+    "M.2 SSD",
+    "NVMe",
+    "NVMe drive",
+    "solid state drive",
+    "M.2 drive",
+    "drive"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Stores your system and files on flash chips.",
+   "fails": "It can fail with little warning, so keep a backup."
+  },
+  {
+   "id": "m2_slot",
+   "name": "M.2 slot",
+   "also": [
+    "SSD slot",
+    "NVMe slot",
+    "M.2 socket",
+    "M.2 connector"
+   ],
+   "system": "storage",
+   "core": false,
+   "does": "The socket the SSD slides into. One small screw holds the far end down.",
+   "fails": "If a new drive isn’t found, take it out and seat it again."
+  },
+  {
+   "id": "wifi_card",
+   "name": "Wi-Fi card",
+   "also": [
+    "wireless card",
+    "WLAN card",
+    "Wi-Fi module",
+    "network card",
+    "Wi-Fi adapter",
+    "Bluetooth card",
+    "wireless adapter"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Handles Wi-Fi and Bluetooth. The two small wires go up to the antennas.",
+   "fails": "If Wi-Fi vanishes after a repair, one of those wires has probably popped off."
+  },
+  {
+   "id": "antenna_cables",
+   "name": "Antenna cables",
+   "also": [
+    "antenna wires",
+    "Wi-Fi cables",
+    "Wi-Fi wires",
+    "aerial wires",
+    "antenna leads"
+   ],
+   "system": "storage",
+   "core": false,
+   "does": "Two thin wires that join the Wi-Fi card to the antennas in the lid.",
+   "fails": "They get pinched easily when the case is closed after a repair."
+  },
+  {
+   "id": "battery",
+   "name": "Battery",
+   "also": [
+    "battery pack",
+    "main battery",
+    "laptop battery",
+    "lithium battery",
+    "battery cells"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Flat rechargeable cells that take up most of the front half.",
+   "fails": "It holds less charge each year. If it swells, stop using it and never puncture it."
+  },
+  {
+   "id": "battery_connector",
+   "name": "Battery connector",
+   "also": [
+    "battery cable",
+    "battery plug",
+    "battery lead",
+    "battery wires"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Joins the battery to the motherboard.",
+   "fails": "Unplug this first in any repair, so nothing inside is live."
+  },
+  {
+   "id": "speakers",
+   "name": "Speakers",
+   "also": [
+    "speaker",
+    "laptop speakers",
+    "stereo speakers",
+    "loudspeakers"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Two small boxes, one for each ear. The boxed-in air makes them sound fuller.",
+   "fails": "Buzzing on low notes usually means dust or a torn cone."
+  },
+  {
+   "id": "charging_port",
+   "name": "Charging port",
+   "also": [
+    "power jack",
+    "DC jack",
+    "charger port",
+    "power port",
+    "charging jack",
+    "DC in jack",
+    "power socket",
+    "charging socket"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Where the charger plugs in. Many newer laptops charge through USB-C instead.",
+   "fails": "Yanking the cord loosens it. If charging cuts in and out as you wiggle the plug, it’s worn."
+  },
+  {
+   "id": "hdmi_port",
+   "name": "HDMI port",
+   "also": [
+    "HDMI",
+    "HDMI output",
+    "HDMI socket"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Sends picture and sound to a TV, monitor or projector.",
+   "fails": "No picture? Check that the TV is set to the right input."
+  },
+  {
+   "id": "usb_c_ports",
+   "name": "USB-C ports",
+   "also": [
+    "USB type C ports",
+    "USB-C",
+    "type C ports",
+    "Thunderbolt ports"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Small oval ports. The plug fits either way up. Many also carry video and charging.",
+   "fails": "Not every one can charge or send video. Look for a small symbol beside it.",
+   "shares": [
+    "USB ports"
+   ]
+  },
+  {
+   "id": "usb_a_ports",
+   "name": "USB-A ports",
+   "also": [
+    "USB type A ports",
+    "USB-A",
+    "USB 3 ports",
+    "type A ports"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "The flat rectangular ports for mice, flash drives and older plugs.",
+   "fails": "If a device cuts out, try another port, then another cable.",
+   "shares": [
+    "USB ports"
+   ]
+  },
+  {
+   "id": "headphone_jack",
+   "name": "Headphone jack",
+   "also": [
+    "audio jack",
+    "headphone port",
+    "3.5 mm jack",
+    "headset jack",
+    "aux port",
+    "audio port"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "A round socket for headphones or a headset.",
+   "fails": "If the speakers stay silent, the laptop may think something is still plugged in here."
+  },
+  {
+   "id": "sd_slot",
+   "name": "SD card slot",
+   "also": [
+    "SD slot",
+    "card reader",
+    "memory card slot",
+    "SD card reader",
+    "SD reader"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Reads memory cards from cameras.",
+   "fails": "Push cards in gently and straight. Bent contacts can’t be fixed easily."
+  },
+  {
+   "id": "lock_slot",
+   "name": "Lock slot",
+   "also": [
+    "Kensington lock",
+    "Kensington slot",
+    "security slot",
+    "Kensington lock slot",
+    "security lock slot"
+   ],
+   "system": "ports",
+   "core": false,
+   "does": "A small slot for a cable lock, so nobody walks off with the laptop.",
+   "fails": "It stops a quick grab, not someone with tools."
+  },
+  {
+   "id": "io_board",
+   "name": "I/O board",
+   "also": [
+    "daughterboard",
+    "daughter board",
+    "USB board",
+    "port board"
+   ],
+   "system": "ports",
+   "core": false,
+   "does": "A small second circuit board that holds the ports on one side.",
+   "fails": "A broken port here can be a cheap fix, because this board is separate from the main one."
+  },
+  {
+   "id": "top_case",
+   "name": "Top case",
+   "also": [
+    "palm rest",
+    "keyboard deck",
+    "upper case",
+    "palmrest",
+    "keyboard frame",
+    "deck"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "The surface your wrists rest on. The keyboard and trackpad sit in it.",
+   "fails": "On some laptops it’s replaced as one piece with the keyboard and battery, which costs more."
+  },
+  {
+   "id": "bottom_cover",
+   "name": "Bottom cover",
+   "also": [
+    "bottom case",
+    "base cover",
+    "bottom panel",
+    "base",
+    "back cover",
+    "bottom plate",
+    "lower case"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "Comes off to reach everything inside.",
+   "fails": "Look for hidden screws under the rubber feet before you pull."
+  },
+  {
+   "id": "air_vents",
+   "name": "Air vents",
+   "also": [
+    "vents",
+    "intake vents",
+    "cooling vents",
+    "air intake",
+    "vent",
+    "grilles"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "Openings under the fans where cool air comes in.",
+   "fails": "A blanket or pillow covers them and the laptop overheats. Use it on something hard."
+  },
+  {
+   "id": "rubber_feet",
+   "name": "Rubber feet",
+   "also": [
+    "feet",
+    "rubber pads",
+    "laptop feet",
+    "rubber strips"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "Stop the laptop sliding and leave a gap so the fans can breathe.",
+   "fails": "If one falls off, the laptop rocks and gets less air."
+  },
+  {
+   "id": "bottom_screws",
+   "name": "Bottom screws",
+   "also": [
+    "screws",
+    "case screws",
+    "cover screws",
+    "base screws"
+   ],
+   "system": "case",
+   "core": false,
+   "does": "Hold the bottom cover on.",
+   "fails": "They can be different lengths. Lay them out in the pattern you took them from."
+  }
+ ]
+}

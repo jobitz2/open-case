@@ -1,0 +1,1150 @@
+{
+ "systems": [
+  {
+   "id": "board",
+   "name": "Motherboard"
+  },
+  {
+   "id": "cooling",
+   "name": "Processor and cooling"
+  },
+  {
+   "id": "gpu",
+   "name": "Graphics card"
+  },
+  {
+   "id": "storage",
+   "name": "Memory and storage"
+  },
+  {
+   "id": "power",
+   "name": "Power and cables"
+  },
+  {
+   "id": "ports",
+   "name": "Rear ports"
+  },
+  {
+   "id": "case",
+   "name": "Case"
+  }
+ ],
+ "parts": [
+  {
+   "id": "motherboard",
+   "name": "Motherboard",
+   "also": [
+    "mainboard",
+    "main board",
+    "mobo",
+    "system board",
+    "logic board"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "The main circuit board. Every other part plugs into it, and it carries power and data between them.",
+   "fails": "A dead board means no start at all, or ports and slots that stop working one by one."
+  },
+  {
+   "id": "cpu_socket",
+   "name": "CPU socket",
+   "also": [
+    "processor socket",
+    "LGA socket"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Holds the processor and connects it to the board through hundreds of tiny contacts. The lever clamps it down.",
+   "fails": "Bent pins are the usual damage. The PC may not start, or may miss some of its memory."
+  },
+  {
+   "id": "ram_slots",
+   "name": "RAM slots",
+   "also": [
+    "memory slots",
+    "DIMM slots",
+    "RAM sockets"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Hold the memory sticks. With two sticks, most boards want them in the second and fourth slots.",
+   "fails": "A stick that isn’t clicked in all the way is a common reason a new PC won’t start."
+  },
+  {
+   "id": "pcie_x16_slot",
+   "name": "PCIe x16 slot",
+   "also": [
+    "x16 slot",
+    "PCI express x16 slot",
+    "graphics card slot",
+    "GPU slot"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "The long slot for the graphics card. It has 16 data lanes, the most of any slot on the board.",
+   "fails": "A card that isn’t fully seated gives no picture or drops out under load.",
+   "shares": [
+    "pcie slot",
+    "pci express slot",
+    "expansion slot"
+   ]
+  },
+  {
+   "id": "pcie_x1_slot",
+   "name": "PCIe x1 slot",
+   "also": [
+    "x1 slot",
+    "PCI express x1 slot"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "A short slot for small add-in cards, such as sound, network or extra USB cards.",
+   "fails": "Often blocked by a thick graphics card, so check the space before buying a card.",
+   "shares": [
+    "pcie slot",
+    "pci express slot",
+    "expansion slot"
+   ]
+  },
+  {
+   "id": "m2_slot",
+   "name": "M.2 slot",
+   "also": [
+    "NVMe slot",
+    "SSD slot",
+    "M.2 socket"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Holds a small SSD flat against the board, with no cables.",
+   "fails": "On some boards, filling this slot turns off one or two SATA ports."
+  },
+  {
+   "id": "sata_ports",
+   "name": "SATA ports",
+   "also": [
+    "SATA connectors",
+    "SATA sockets"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Data sockets for hard drives and 2.5-inch SSDs.",
+   "fails": "If a drive goes missing, try another port and another cable first."
+  },
+  {
+   "id": "chipset",
+   "name": "Chipset",
+   "also": [
+    "PCH",
+    "platform controller hub",
+    "southbridge",
+    "chipset heatsink"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "A helper chip, under this small heatsink. It connects USB, SATA and the slower slots to the processor.",
+   "fails": "If it overheats, USB devices and drives can drop out."
+  },
+  {
+   "id": "vrm_heatsink",
+   "name": "VRM heatsink",
+   "also": [
+    "VRM",
+    "VRM cooler",
+    "voltage regulator heatsink",
+    "VRM heat sink"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Cools the circuits that turn 12 volts into the roughly 1 volt a processor runs on.",
+   "fails": "When these circuits get too hot, the processor slows down to protect them."
+  },
+  {
+   "id": "chokes",
+   "name": "Chokes",
+   "also": [
+    "inductors",
+    "coils",
+    "power chokes"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Coils in square cases that smooth the power going to the processor.",
+   "fails": "They can buzz or whine under load. It’s annoying but usually harmless."
+  },
+  {
+   "id": "capacitors",
+   "name": "Capacitors",
+   "also": [
+    "caps",
+    "capacitor"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Small cans that store a little charge and even out dips in the power.",
+   "fails": "Old ones bulge at the top or leak, and the PC starts to crash at random."
+  },
+  {
+   "id": "cmos_battery",
+   "name": "CMOS battery",
+   "also": [
+    "battery",
+    "coin cell",
+    "coin battery",
+    "coin cell battery",
+    "CR2032",
+    "motherboard battery",
+    "BIOS battery"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "A coin cell that keeps the clock running while the PC is unplugged.",
+   "fails": "When it runs flat, the date and time reset and some settings may be lost. It’s a cheap swap."
+  },
+  {
+   "id": "bios_chip",
+   "name": "BIOS chip",
+   "also": [
+    "BIOS",
+    "UEFI chip",
+    "BIOS flash chip",
+    "firmware chip"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Stores the first program that runs when you press the power button.",
+   "fails": "A failed update can leave the PC unable to start. Many boards have a recovery button for this."
+  },
+  {
+   "id": "atx_connector",
+   "name": "24-pin power connector",
+   "also": [
+    "24 pin connector",
+    "ATX connector",
+    "motherboard power connector",
+    "ATX power connector",
+    "24 pin socket"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "The main power socket on the board.",
+   "fails": "If the plug isn’t pushed in until it clicks, nothing turns on."
+  },
+  {
+   "id": "cpu_power_connector",
+   "name": "CPU power connector",
+   "also": [
+    "EPS connector",
+    "8 pin CPU connector",
+    "EPS 12V connector",
+    "CPU power socket"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "A separate socket that feeds the processor. It sits in the top corner.",
+   "fails": "Forgetting this one is a classic first-build mistake: the fans spin but nothing appears on screen."
+  },
+  {
+   "id": "front_panel_header",
+   "name": "Front panel header",
+   "also": [
+    "power button header",
+    "f panel",
+    "f panel header",
+    "power switch header"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Small pins for the wires from the power button and case lights.",
+   "fails": "With the wires on the wrong pins, the power button does nothing."
+  },
+  {
+   "id": "usb_header",
+   "name": "USB 3 header",
+   "also": [
+    "USB header",
+    "USB 3.0 header",
+    "front USB header",
+    "internal USB header"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Connects the USB ports on the case to the board.",
+   "fails": "Its pins bend easily. If the front USB ports are dead, look here."
+  },
+  {
+   "id": "fan_header",
+   "name": "Fan header",
+   "also": [
+    "CPU fan header",
+    "fan connector",
+    "fan pins"
+   ],
+   "system": "board",
+   "core": true,
+   "does": "Four pins that power a fan and control its speed.",
+   "fails": "If the board sees no processor fan here, many boards stop with a warning at startup."
+  },
+  {
+   "id": "audio_chip",
+   "name": "Audio chip",
+   "also": [
+    "audio codec",
+    "sound chip",
+    "onboard audio",
+    "codec"
+   ],
+   "system": "board",
+   "core": false,
+   "does": "Turns digital sound into a signal for headphones and speakers, and the microphone signal back into data.",
+   "fails": "Crackles or no sound. Check the driver first, then try a USB headset."
+  },
+  {
+   "id": "cpu",
+   "name": "CPU",
+   "also": [
+    "processor",
+    "central processing unit",
+    "CPU chip"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "The main processor. It runs the instructions in every program.",
+   "fails": "It rarely fails. If the PC slows down under load, heat is more likely the cause."
+  },
+  {
+   "id": "thermal_paste",
+   "name": "Thermal paste",
+   "also": [
+    "thermal compound",
+    "thermal grease",
+    "heatsink paste",
+    "thermal interface material"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "Fills the tiny gaps between the processor and its cooler, so heat can cross.",
+   "fails": "Dried-out or missing paste makes the processor run hot and slow down."
+  },
+  {
+   "id": "cpu_heatsink",
+   "name": "CPU heatsink",
+   "also": [
+    "CPU cooler",
+    "heatsink",
+    "tower cooler",
+    "air cooler",
+    "cooler",
+    "heatsink fins",
+    "processor heatsink",
+    "processor cooler"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "A stack of thin metal fins that gives heat a large surface to leave from.",
+   "fails": "Dust between the fins blocks the air. Clean it when temperatures creep up."
+  },
+  {
+   "id": "heat_pipes",
+   "name": "Heat pipes",
+   "also": [
+    "heatpipes",
+    "copper pipes",
+    "cooling pipes"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "Sealed copper pipes with a little liquid inside. It boils at the hot end, and the vapor carries heat up to the fins.",
+   "fails": "A cracked or badly bent pipe stops moving heat, and the cooler has to be replaced."
+  },
+  {
+   "id": "cooler_bracket",
+   "name": "Cooler bracket",
+   "also": [
+    "mounting bracket",
+    "cooler mount",
+    "CPU cooler bracket",
+    "cooler mounting bracket",
+    "CPU bracket"
+   ],
+   "system": "cooling",
+   "core": false,
+   "does": "Screws to the board and presses the cooler onto the processor.",
+   "fails": "Uneven screws leave a gap on one side, and the processor runs hot."
+  },
+  {
+   "id": "cpu_fan",
+   "name": "CPU fan",
+   "also": [
+    "cooler fan",
+    "CPU cooler fan",
+    "processor fan"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "Pushes air through the fins of the processor cooler.",
+   "fails": "If it stops, the processor heats up quickly, then slows down or shuts the PC off."
+  },
+  {
+   "id": "case_fans",
+   "name": "Case fans",
+   "also": [
+    "chassis fans",
+    "intake fans",
+    "exhaust fan",
+    "system fans"
+   ],
+   "system": "cooling",
+   "core": true,
+   "does": "The front fans pull cool air in and the rear one pushes warm air out.",
+   "fails": "Fitted backwards, a fan fights the others. Air usually leaves on the side with the crossed support bars."
+  },
+  {
+   "id": "graphics_card",
+   "name": "Graphics card",
+   "also": [
+    "GPU",
+    "video card",
+    "GPU card",
+    "display card"
+   ],
+   "system": "gpu",
+   "core": true,
+   "does": "Draws everything you see on screen. It has its own processor, memory and cooling.",
+   "fails": "Colored blocks, flickering or a black screen in games. Try a new driver before a new card."
+  },
+  {
+   "id": "gpu_chip",
+   "name": "GPU chip",
+   "also": [
+    "graphics chip",
+    "graphics processor",
+    "graphics processing unit",
+    "GPU die",
+    "GPU core"
+   ],
+   "system": "gpu",
+   "core": true,
+   "does": "The processor on the graphics card. It does thousands of small calculations at the same time.",
+   "fails": "If it overheats it slows down, and games start to stutter.",
+   "shares": [
+    "gpu"
+   ]
+  },
+  {
+   "id": "vram",
+   "name": "Video memory",
+   "also": [
+    "VRAM",
+    "VRAM chips",
+    "graphics memory",
+    "GPU memory",
+    "video RAM",
+    "GDDR",
+    "memory chips"
+   ],
+   "system": "gpu",
+   "core": true,
+   "does": "Memory on the graphics card. It holds the images and shapes being drawn.",
+   "fails": "When it fills up, games stutter. Faulty chips show up as odd patterns on screen."
+  },
+  {
+   "id": "gpu_heatsink",
+   "name": "Graphics card heatsink",
+   "also": [
+    "GPU heatsink",
+    "GPU cooler",
+    "graphics card cooler",
+    "video card heatsink"
+   ],
+   "system": "gpu",
+   "core": true,
+   "does": "Carries heat from the graphics chip and its memory into the fins.",
+   "fails": "Packed with dust, it makes the card loud and slow.",
+   "shares": [
+    "heatsink"
+   ]
+  },
+  {
+   "id": "gpu_fans",
+   "name": "Graphics card fans",
+   "also": [
+    "GPU fans",
+    "video card fans",
+    "graphics fans"
+   ],
+   "system": "gpu",
+   "core": true,
+   "does": "Blow air into the card’s heatsink. On many cards they stop when there is little work to do.",
+   "fails": "A worn fan rattles or sticks. You can often replace the fan without replacing the card."
+  },
+  {
+   "id": "gpu_backplate",
+   "name": "Graphics card backplate",
+   "also": [
+    "backplate",
+    "GPU backplate",
+    "back plate",
+    "video card backplate"
+   ],
+   "system": "gpu",
+   "core": false,
+   "does": "Stiffens the card and protects the back of its circuit board.",
+   "fails": "It rarely fails, but a heavy card can still sag. A small support post fixes that."
+  },
+  {
+   "id": "gpu_power_connector",
+   "name": "Graphics card power connector",
+   "also": [
+    "GPU power connector",
+    "PCIe power connector",
+    "GPU power socket",
+    "graphics card power socket"
+   ],
+   "system": "gpu",
+   "core": true,
+   "does": "Brings extra power straight from the power supply, because the slot alone can’t feed a big card.",
+   "fails": "A loose plug can overheat and melt. Push it all the way in."
+  },
+  {
+   "id": "gpu_edge_connector",
+   "name": "Edge connector",
+   "also": [
+    "gold fingers",
+    "card edge connector",
+    "card edge",
+    "PCIe edge connector",
+    "gold contacts",
+    "PCIe connector"
+   ],
+   "system": "gpu",
+   "core": false,
+   "does": "The gold contacts that slide into the slot on the motherboard.",
+   "fails": "Dirt on the contacts can stop the card being found. Clean them gently and refit the card."
+  },
+  {
+   "id": "ram",
+   "name": "RAM sticks",
+   "also": [
+    "RAM",
+    "memory",
+    "memory sticks",
+    "memory modules",
+    "DIMMs",
+    "RAM modules",
+    "random access memory",
+    "system memory",
+    "DDR5",
+    "DDR4"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Fast short-term memory for whatever is open right now. It empties when the power goes off.",
+   "fails": "A bad stick causes random crashes. Test one stick at a time to find it."
+  },
+  {
+   "id": "nvme_ssd",
+   "name": "NVMe SSD",
+   "also": [
+    "M.2 SSD",
+    "M.2 drive",
+    "NVMe",
+    "NVMe drive",
+    "NVMe solid state drive"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Stores your system and files on flash chips. Usually the fastest drive in the PC.",
+   "fails": "It can fail with little warning, so keep a backup.",
+   "shares": [
+    "ssd",
+    "solid state drive"
+   ]
+  },
+  {
+   "id": "m2_heatsink",
+   "name": "M.2 heatsink",
+   "also": [
+    "SSD heatsink",
+    "NVMe heatsink",
+    "M.2 cover",
+    "SSD cooler",
+    "M.2 heat sink"
+   ],
+   "system": "storage",
+   "core": false,
+   "does": "A metal cover that keeps a fast SSD cool.",
+   "fails": "Leaving the plastic film on the pad underneath stops it from cooling properly."
+  },
+  {
+   "id": "sata_ssd",
+   "name": "SATA SSD",
+   "also": [
+    "2.5 inch SSD",
+    "2.5 inch drive",
+    "SATA solid state drive",
+    "SATA drive"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "A flash drive in a flat case. Slower than an NVMe drive, much faster than a hard drive.",
+   "fails": "If it vanishes, check both cables. It needs one for data and one for power.",
+   "shares": [
+    "ssd",
+    "solid state drive"
+   ]
+  },
+  {
+   "id": "hard_drive",
+   "name": "Hard drive",
+   "also": [
+    "HDD",
+    "hard disk",
+    "hard disk drive",
+    "mechanical drive"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Stores files on spinning magnetic disks. Cheap for lots of space.",
+   "fails": "Clicking or grinding means it is failing. Copy your files off right away."
+  },
+  {
+   "id": "platters",
+   "name": "Platters",
+   "also": [
+    "disks",
+    "hard drive platters",
+    "hard drive disks",
+    "platter",
+    "magnetic disks"
+   ],
+   "system": "storage",
+   "core": false,
+   "does": "The mirror-smooth disks inside a hard drive. Your files are stored on their magnetic coating.",
+   "fails": "A scratched platter loses the data in that spot for good."
+  },
+  {
+   "id": "spindle_motor",
+   "name": "Spindle motor",
+   "also": [
+    "spindle",
+    "hard drive motor",
+    "platter motor",
+    "drive motor"
+   ],
+   "system": "storage",
+   "core": false,
+   "does": "Spins the disks, often at 5,400 or 7,200 turns a minute.",
+   "fails": "If it seizes, the drive goes silent or just hums."
+  },
+  {
+   "id": "actuator_arm",
+   "name": "Actuator arm",
+   "also": [
+    "actuator",
+    "read write head",
+    "read write arm",
+    "read head",
+    "head arm",
+    "hard drive arm",
+    "arm"
+   ],
+   "system": "storage",
+   "core": false,
+   "does": "Swings the read and write heads across the disks.",
+   "fails": "When it can’t find its place it keeps trying again. That is the “click of death”."
+  },
+  {
+   "id": "drive_cage",
+   "name": "Drive cage",
+   "also": [
+    "drive bay",
+    "hard drive cage",
+    "HDD cage",
+    "hard drive bay",
+    "drive bays",
+    "drive rack"
+   ],
+   "system": "storage",
+   "core": true,
+   "does": "Holds hard drives and SSDs in the case.",
+   "fails": "Loose screws let a hard drive rattle."
+  },
+  {
+   "id": "power_supply",
+   "name": "Power supply",
+   "also": [
+    "PSU",
+    "power supply unit",
+    "power unit",
+    "power pack"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Turns wall power into the 12, 5 and 3.3 volts the parts use.",
+   "fails": "Sudden shutdowns, a burning smell or no start. Never open one: it can hold a dangerous charge."
+  },
+  {
+   "id": "psu_fan",
+   "name": "Power supply fan",
+   "also": [
+    "PSU fan",
+    "power supply cooling fan"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Pulls air through the power supply. Here it draws from under the case.",
+   "fails": "A blocked filter or a stopped fan makes the supply overheat and cut out."
+  },
+  {
+   "id": "transformer",
+   "name": "Transformer",
+   "also": [
+    "PSU transformer",
+    "main transformer",
+    "power transformer",
+    "high frequency transformer"
+   ],
+   "system": "power",
+   "core": false,
+   "does": "The yellow-wrapped block inside the power supply. It steps the voltage down and keeps wall power separate from the parts.",
+   "fails": "If it fails, replace the whole power supply. It isn’t safe to repair at home."
+  },
+  {
+   "id": "power_inlet",
+   "name": "Power inlet",
+   "also": [
+    "power socket",
+    "AC inlet",
+    "IEC socket",
+    "power cord socket",
+    "mains socket",
+    "AC power socket",
+    "power plug"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Where the cord from the wall plugs in.",
+   "fails": "A loose cord here looks just like a dead PC. Check it first."
+  },
+  {
+   "id": "power_switch",
+   "name": "Power supply switch",
+   "also": [
+    "PSU switch",
+    "power switch",
+    "rocker switch",
+    "on off switch",
+    "main switch"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Cuts power to the whole PC. The | mark is on and O is off.",
+   "fails": "If the PC seems dead, make sure someone didn’t flip this off."
+  },
+  {
+   "id": "atx_cable",
+   "name": "24-pin power cable",
+   "also": [
+    "24 pin cable",
+    "ATX cable",
+    "motherboard power cable",
+    "ATX power cable",
+    "motherboard cable"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "The thick bundle that powers the motherboard.",
+   "fails": "Don’t mix cables between power supply brands. The plugs may fit but be wired differently."
+  },
+  {
+   "id": "cpu_power_cable",
+   "name": "CPU power cable",
+   "also": [
+    "EPS cable",
+    "8 pin CPU cable",
+    "CPU cable",
+    "EPS power cable",
+    "processor power cable"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Runs behind the motherboard and up to the processor’s power socket.",
+   "fails": "Too short for a tall case? Use an extension instead of stretching it."
+  },
+  {
+   "id": "gpu_power_cable",
+   "name": "Graphics card power cable",
+   "also": [
+    "GPU power cable",
+    "PCIe power cable",
+    "PCIe cable",
+    "GPU cable"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Carries extra power to the graphics card.",
+   "fails": "A sharp bend right at the plug can loosen it. Leave a gentle curve."
+  },
+  {
+   "id": "sata_power_cable",
+   "name": "SATA power cable",
+   "also": [
+    "drive power cable",
+    "hard drive power cable",
+    "SSD power cable"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "Powers hard drives and 2.5-inch SSDs. One cable often has several plugs.",
+   "fails": "If several drives vanish together, this cable is a good first suspect."
+  },
+  {
+   "id": "sata_data_cable",
+   "name": "SATA data cable",
+   "also": [
+    "SATA cable",
+    "hard drive data cable",
+    "SSD data cable",
+    "drive data cable"
+   ],
+   "system": "power",
+   "core": true,
+   "does": "The thin cable that carries files between a drive and the motherboard.",
+   "fails": "A worn cable causes slow copies and read errors. It’s cheap to replace."
+  },
+  {
+   "id": "front_panel_cables",
+   "name": "Front panel cables",
+   "also": [
+    "front panel wires",
+    "power button cable",
+    "case cables",
+    "front panel cable",
+    "power switch cable"
+   ],
+   "system": "power",
+   "core": false,
+   "does": "Thin wires from the case’s power button and lights to the motherboard.",
+   "fails": "One loose plug and the power button stops working."
+  },
+  {
+   "id": "usb_a_ports",
+   "name": "USB-A ports",
+   "also": [
+    "USB type A ports",
+    "USB 3 ports",
+    "USB-A",
+    "rear USB ports"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "The flat rectangular ports for keyboards, mice and flash drives.",
+   "fails": "A device that cuts out may just need another port. Try one on the back first.",
+   "shares": [
+    "usb port"
+   ]
+  },
+  {
+   "id": "usb_c_port",
+   "name": "USB-C port",
+   "also": [
+    "USB type C port",
+    "USB-C",
+    "type C port"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "The small oval port. The plug fits either way up.",
+   "fails": "Pocket lint and dust pack inside, and the plug stops holding.",
+   "shares": [
+    "usb port"
+   ]
+  },
+  {
+   "id": "ethernet_port",
+   "name": "Ethernet port",
+   "also": [
+    "LAN port",
+    "network port",
+    "RJ45 port",
+    "Ethernet jack",
+    "internet port",
+    "Ethernet",
+    "RJ45"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Wired network connection. Steadier than Wi-Fi.",
+   "fails": "No lights beside the port usually means a bad cable or a router that is off."
+  },
+  {
+   "id": "audio_jacks",
+   "name": "Audio jacks",
+   "also": [
+    "audio ports",
+    "headphone jacks",
+    "3.5 mm jacks",
+    "sound ports",
+    "headphone jack",
+    "audio port"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Green is for headphones or speakers, pink or red for a microphone, blue for sound coming in.",
+   "fails": "No sound is often just a plug in the wrong color."
+  },
+  {
+   "id": "wifi_antennas",
+   "name": "Wi-Fi antennas",
+   "also": [
+    "antennas",
+    "Wi-Fi aerials",
+    "aerials",
+    "wireless antennas",
+    "Bluetooth antennas",
+    "antenna"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Send and receive Wi-Fi and Bluetooth.",
+   "fails": "Left off, the signal is weak even next to the router."
+  },
+  {
+   "id": "hdmi_port",
+   "name": "HDMI port",
+   "also": [
+    "HDMI",
+    "HDMI output",
+    "HDMI socket"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Sends picture and sound to a monitor or TV.",
+   "fails": "No picture? Make sure the cable is in the graphics card and not the motherboard."
+  },
+  {
+   "id": "displayport",
+   "name": "DisplayPort outputs",
+   "also": [
+    "DisplayPort",
+    "display ports",
+    "DP",
+    "DP ports",
+    "DisplayPort sockets"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "Send picture and sound to a monitor. Often the better choice for high refresh rates.",
+   "fails": "Many plugs have a small latch. Press it before pulling, or you can damage the port."
+  },
+  {
+   "id": "io_shield",
+   "name": "I/O shield",
+   "also": [
+    "I/O plate",
+    "I/O panel",
+    "rear I/O",
+    "I/O cover",
+    "rear I/O panel",
+    "input output shield"
+   ],
+   "system": "ports",
+   "core": true,
+   "does": "A metal plate that fills the gap around the rear ports.",
+   "fails": "It’s easy to forget when building. On many boards it has to go in before the motherboard."
+  },
+  {
+   "id": "case_frame",
+   "name": "Case frame",
+   "also": [
+    "case",
+    "chassis",
+    "tower",
+    "frame",
+    "computer case",
+    "PC chassis"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "The metal skeleton that everything bolts to.",
+   "fails": "A bent frame makes cards and panels hard to line up."
+  },
+  {
+   "id": "glass_panel",
+   "name": "Glass side panel",
+   "also": [
+    "glass panel",
+    "tempered glass",
+    "glass",
+    "tempered glass panel",
+    "side window",
+    "window"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "A toughened glass side, so you can see the parts.",
+   "fails": "It can shatter if a corner hits a hard floor. Rest it on something soft.",
+   "shares": [
+    "side panel"
+   ]
+  },
+  {
+   "id": "side_panel",
+   "name": "Metal side panel",
+   "also": [
+    "solid side panel",
+    "right side panel",
+    "steel side panel",
+    "back side panel"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "Covers the back of the motherboard tray, where the cables run.",
+   "fails": "If it won’t close, there are too many cables behind it.",
+   "shares": [
+    "side panel"
+   ]
+  },
+  {
+   "id": "front_panel",
+   "name": "Front panel",
+   "also": [
+    "front cover",
+    "front mesh",
+    "mesh front",
+    "mesh panel",
+    "bezel",
+    "front grille",
+    "front bezel"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "The face of the case. Mesh lets the front fans breathe.",
+   "fails": "Clogged with dust, it starves the fans and everything runs hotter."
+  },
+  {
+   "id": "dust_filter",
+   "name": "Dust filter",
+   "also": [
+    "top filter",
+    "fan filter",
+    "filter",
+    "dust screen",
+    "mesh filter"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "A fine mesh that keeps dust out. This one lifts off the top.",
+   "fails": "A clogged filter blocks air. Rinse it, and let it dry fully before it goes back."
+  },
+  {
+   "id": "psu_shroud",
+   "name": "Power supply shroud",
+   "also": [
+    "PSU shroud",
+    "PSU cover",
+    "shroud",
+    "power supply cover",
+    "PSU basement"
+   ],
+   "system": "case",
+   "core": false,
+   "does": "A cover that hides the power supply and spare cable.",
+   "fails": "It can hide loose plugs, so take a look underneath when a drive goes missing."
+  },
+  {
+   "id": "standoffs",
+   "name": "Standoffs",
+   "also": [
+    "motherboard standoffs",
+    "brass standoffs",
+    "spacers",
+    "stand offs",
+    "motherboard spacers"
+   ],
+   "system": "case",
+   "core": false,
+   "does": "Small brass posts that hold the motherboard off the metal tray.",
+   "fails": "A missing or extra one can short the board against the case."
+  },
+  {
+   "id": "slot_covers",
+   "name": "Slot covers",
+   "also": [
+    "expansion slot covers",
+    "PCIe slot covers",
+    "blanking plates",
+    "slot blanks",
+    "PCI covers",
+    "expansion covers"
+   ],
+   "system": "case",
+   "core": false,
+   "does": "Metal strips that close the unused card openings at the back.",
+   "fails": "Leave them off and dust gets in."
+  },
+  {
+   "id": "thumbscrews",
+   "name": "Thumbscrews",
+   "also": [
+    "screws",
+    "thumb screws",
+    "panel screws",
+    "case screws"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "Hold the side panels on. You can undo them without a screwdriver.",
+   "fails": "Lose one and the panel rattles."
+  },
+  {
+   "id": "power_button",
+   "name": "Power button",
+   "also": [
+    "on button",
+    "start button",
+    "power on button"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "Tells the motherboard to start. Hold it for several seconds to force the PC off.",
+   "fails": "If it does nothing, check the small wires on the front panel header."
+  },
+  {
+   "id": "front_usb_ports",
+   "name": "Front ports",
+   "also": [
+    "front USB ports",
+    "front I/O",
+    "front panel ports",
+    "front USB",
+    "front I/O ports",
+    "top ports",
+    "front panel USB"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "USB and headphone sockets where you can reach them.",
+   "fails": "Dead front ports usually mean the cable inside has come off the motherboard.",
+   "shares": [
+    "usb port"
+   ]
+  },
+  {
+   "id": "case_feet",
+   "name": "Case feet",
+   "also": [
+    "feet",
+    "rubber feet",
+    "rubber pads",
+    "stands",
+    "case foot"
+   ],
+   "system": "case",
+   "core": true,
+   "does": "Lift the case so air can reach the power supply fan, and soak up vibration.",
+   "fails": "On thick carpet the fan underneath can still be blocked. Use a board or a stand."
+  }
+ ]
+}
