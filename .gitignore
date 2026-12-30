@@ -2,3 +2,4 @@ model/build/
 .playwright-mcp/
 .DS_Store
 _*.html
+__pycache__/
